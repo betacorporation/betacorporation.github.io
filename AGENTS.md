@@ -52,3 +52,7 @@ use the editor.
 ## Lead forms
 
 - The quote popup (`src/components/site/QuoteForm.tsx`, rules in `src/lib/lead-form.ts`) posts to FormSubmit's AJAX endpoint for the owner's email from `site-contact.ts`, with no backend or database. Why: the GitHub Pages copy is static files only, and the owner chose email delivery through a free form service.
+
+## Client account
+
+- `/account` and `/reset-password` are public routes backed by Lovable Cloud Auth + RLS tables (`profiles`, `user_roles`, `client_projects`, `client_invoices`, `support_requests`) and the `submit_mpesa_reference` RPC, with modular UI under `src/components/account/` and a single `onAuthStateChange` subscriber in `src/routes/__root.tsx`. Why: public routes prerender cleanly for GitHub Pages while RLS protects all client data and adapts the portal across phone, tablet, and desktop.
