@@ -7,7 +7,7 @@ import { changePasswordSchema, profileSchema, type ClientProfile } from "@/lib/a
 import { AUTH_QUERY_KEY } from "@/lib/use-auth-session";
 
 const FIELD =
-  "mt-1.5 block h-11 w-full rounded-md border border-[hsl(var(--border))] bg-[hsl(var(--background))] px-3.5 text-sm !text-[hsl(var(--foreground))] outline-none focus:border-[hsl(var(--primary))] focus:ring-2 focus:ring-[hsl(var(--primary)/0.2)]";
+  "mt-1.5 block h-11 w-full rounded-md border border-[hsl(var(--border))] !bg-[hsl(var(--background))] !px-3.5 text-sm !text-[hsl(var(--foreground))] outline-none focus:border-[hsl(var(--primary))] focus:ring-2 focus:ring-[hsl(var(--primary)/0.2)]";
 
 export function ProfilePanel({
   userId,
@@ -88,7 +88,7 @@ export function ProfilePanel({
         <p className={`text-sm ${TEXT_SOFT}`}>Keep your contact details and password up to date.</p>
       </div>
 
-      <div className="grid grid-cols-1 gap-6 xl:grid-cols-2">
+      <div className="grid grid-cols-1 gap-6 xl:grid-cols-2!">
         <form onSubmit={handleSaveProfile} className={`${CARD} space-y-4 p-5 sm:p-6`} noValidate>
           <div className="flex items-center gap-2.5">
             <UserRound className={`h-5 w-5 ${TEXT_PRIMARY}`} aria-hidden="true" />

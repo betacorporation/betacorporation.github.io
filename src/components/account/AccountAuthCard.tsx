@@ -11,7 +11,7 @@ import { AUTH_QUERY_KEY } from "@/lib/use-auth-session";
 type AuthMode = "signin" | "signup" | "forgot";
 
 const INPUT =
-  "mt-1.5 block h-11 w-full rounded-md border border-[hsl(var(--border))] bg-[hsl(var(--background))] px-3.5 text-sm !text-[hsl(var(--foreground))] outline-none focus:border-[hsl(var(--primary))] focus:ring-2 focus:ring-[hsl(var(--primary)/0.2)]";
+  "mt-1.5 block h-11 w-full rounded-md border border-[hsl(var(--border))] !bg-[hsl(var(--background))] !px-3.5 text-sm !text-[hsl(var(--foreground))] outline-none focus:border-[hsl(var(--primary))] focus:ring-2 focus:ring-[hsl(var(--primary)/0.2)]";
 
 function GoogleLogo() {
   return (
@@ -117,8 +117,8 @@ export function AccountAuthCard() {
 
   return (
     <section className="py-10 md:py-16">
-      <div className="container mx-auto grid w-full max-w-6xl grid-cols-1 items-start gap-8 px-4 lg:grid-cols-[minmax(0,1fr)_440px] lg:gap-12">
-        <div className="order-2 lg:order-1">
+      <div className="container mx-auto grid w-full max-w-6xl grid-cols-1 items-start gap-8 px-4 lg:grid-cols-[minmax(0,1fr)_440px]! lg:gap-12">
+        <div className="order-2 lg:order-1!">
           <span className={`inline-block rounded-full bg-[hsl(var(--primary)/0.1)] px-3 py-1 text-xs font-semibold uppercase tracking-wider ${TEXT_PRIMARY}`}>
             Client Portal
           </span>
@@ -128,7 +128,7 @@ export function AccountAuthCard() {
           <p className={`mt-3 max-w-xl text-base leading-relaxed sm:text-lg ${TEXT_SOFT}`}>
             Track your websites and apps, view invoices with M-Pesa payment details, and message our team from your phone, tablet, or desktop.
           </p>
-          <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-3 lg:grid-cols-1">
+          <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-3! lg:grid-cols-1!">
             {[
               { icon: FileText, title: "Live project progress", text: "See milestones, preview links, and request new projects in one place." },
               { icon: Receipt, title: "Invoices & M-Pesa", text: "Check balances in KES and submit M-Pesa transaction codes for fast confirmation." },
@@ -151,7 +151,7 @@ export function AccountAuthCard() {
           </p>
         </div>
 
-        <div className={`${CARD} order-1 p-6 sm:p-8 lg:order-2`}>
+        <div className={`${CARD} order-1 p-6 sm:p-8 lg:order-2!`}>
           {mode !== "forgot" && (
             <div className="grid grid-cols-2 rounded-lg bg-[hsl(var(--secondary))] p-1" role="tablist" aria-label="Account access">
               <button
@@ -159,7 +159,7 @@ export function AccountAuthCard() {
                 role="tab"
                 aria-selected={mode === "signin"}
                 onClick={() => switchMode("signin")}
-                className={`h-9 rounded-md text-sm font-semibold transition-colors ${mode === "signin" ? "bg-[hsl(var(--background))] shadow-sm !text-[hsl(var(--primary))]" : TEXT_SOFT}`}
+                className={`h-9 rounded-md text-sm font-semibold transition-colors ${mode === "signin" ? "!bg-[hsl(var(--background))] shadow-sm !text-[hsl(var(--primary))]" : TEXT_SOFT}`}
               >
                 Sign In
               </button>
@@ -168,7 +168,7 @@ export function AccountAuthCard() {
                 role="tab"
                 aria-selected={mode === "signup"}
                 onClick={() => switchMode("signup")}
-                className={`h-9 rounded-md text-sm font-semibold transition-colors ${mode === "signup" ? "bg-[hsl(var(--background))] shadow-sm !text-[hsl(var(--primary))]" : TEXT_SOFT}`}
+                className={`h-9 rounded-md text-sm font-semibold transition-colors ${mode === "signup" ? "!bg-[hsl(var(--background))] shadow-sm !text-[hsl(var(--primary))]" : TEXT_SOFT}`}
               >
                 Create Account
               </button>

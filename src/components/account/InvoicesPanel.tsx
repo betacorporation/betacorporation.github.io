@@ -43,7 +43,7 @@ export function InvoicesPanel({ userId, invoices }: { userId: string; invoices: 
         <p className={`text-sm ${TEXT_SOFT}`}>Review balances, receipts, and submit M-Pesa confirmation codes.</p>
       </div>
 
-      <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
+      <div className="grid grid-cols-1 gap-4 sm:grid-cols-3!">
         <div className={`${CARD} p-4 sm:p-5`}>
           <p className={`text-xs font-semibold uppercase tracking-wider ${TEXT_MUTED}`}>Balance Due</p>
           <p className={`mt-2 text-2xl font-bold ${balanceDue > 0 ? TEXT_PRIMARY : "!text-emerald-700"}`}>{formatKes(balanceDue)}</p>
@@ -123,7 +123,7 @@ export function InvoicesPanel({ userId, invoices }: { userId: string; invoices: 
                           value={refInput}
                           onChange={e => setRefInput(e.target.value)}
                           placeholder="Enter M-Pesa code e.g. TK48AB12CD"
-                          className="h-10 flex-1 rounded-md border border-[hsl(var(--border))] bg-[hsl(var(--background))] px-3 text-sm uppercase !text-[hsl(var(--foreground))] outline-none focus:border-[hsl(var(--primary))]"
+                          className="h-10 flex-1 rounded-md border border-[hsl(var(--border))] !bg-[hsl(var(--background))] !px-3 text-sm uppercase !text-[hsl(var(--foreground))] outline-none focus:border-[hsl(var(--primary))]"
                         />
                         <div className="flex gap-2">
                           <button type="submit" disabled={busyId === invoice.id} className={`${BTN_PRIMARY} h-10 flex-1 px-4 sm:flex-none disabled:opacity-60`}>
