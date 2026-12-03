@@ -97,7 +97,7 @@ export function ProjectsPanel({ userId, projects }: { userId: string; projects: 
           )}
         </div>
       ) : (
-        <div className="grid grid-cols-1 gap-4 xl:grid-cols-2">
+        <div className="grid grid-cols-1 gap-4 xl:grid-cols-2!">
           {projects.map(project => {
             const badge = projectStatusMeta(project.status);
             const pct = Math.min(100, Math.max(0, project.progress));

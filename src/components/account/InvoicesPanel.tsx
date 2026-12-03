@@ -43,7 +43,7 @@ export function InvoicesPanel({ userId, invoices }: { userId: string; invoices: 
         <p className={`text-sm ${TEXT_SOFT}`}>Review balances, receipts, and submit M-Pesa confirmation codes.</p>
       </div>
 
-      <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
+      <div className="grid grid-cols-1 gap-4 sm:grid-cols-3!">
         <div className={`${CARD} p-4 sm:p-5`}>
           <p className={`text-xs font-semibold uppercase tracking-wider ${TEXT_MUTED}`}>Balance Due</p>
           <p className={`mt-2 text-2xl font-bold ${balanceDue > 0 ? TEXT_PRIMARY : "!text-emerald-700"}`}>{formatKes(balanceDue)}</p>

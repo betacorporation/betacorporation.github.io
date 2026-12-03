@@ -93,13 +93,13 @@ export function AccountPortal({ user, profile, isAdmin }: { user: User; profile:
             </div>
             <button type="button" onClick={handleSignOut} className={`${BTN_OUTLINE} h-10 shrink-0 px-3.5 sm:px-4`} aria-label="Sign out">
               <LogOut className="h-4 w-4" aria-hidden="true" />
-              <span className="hidden sm:inline">Sign Out</span>
+              <span className="hidden sm:inline!">Sign Out</span>
             </button>
           </div>
         </div>
 
         {/* Tablet horizontal navigation bar (md up to lg) */}
-        <nav aria-label="Client account sections" className="mb-6 hidden grid-cols-5 gap-2 rounded-xl border border-[hsl(var(--border))] bg-[hsl(var(--card))] p-1.5 md:grid lg:hidden">
+        <nav aria-label="Client account sections" className="mb-6 hidden md:grid! lg:hidden! grid-cols-5! gap-2 rounded-xl border border-[hsl(var(--border))] bg-[hsl(var(--card))] p-1.5">
           {NAV_ITEMS.map(item => {
             const active = tab === item.id;
             const count = badgeFor(item.id);
@@ -120,8 +120,8 @@ export function AccountPortal({ user, profile, isAdmin }: { user: User; profile:
         </nav>
 
         {/* Desktop sidebar + main content */}
-        <div className="grid grid-cols-1 gap-6 lg:grid-cols-[240px_minmax(0,1fr)]">
-          <aside className="hidden lg:block">
+        <div className="grid grid-cols-1 gap-6 lg:grid-cols-[240px_minmax(0,1fr)]!">
+          <aside className="hidden lg:block!">
             <nav aria-label="Client account sidebar" className={`${CARD} sticky top-24 space-y-1 p-2.5`}>
               {NAV_ITEMS.map(item => {
                 const active = tab === item.id;
@@ -150,7 +150,7 @@ export function AccountPortal({ user, profile, isAdmin }: { user: User; profile:
               <div className={`${CARD} p-8 text-center text-sm ${TEXT_MUTED}`}>Loading your account...</div>
             ) : tab === "overview" ? (
               <div className="space-y-6">
-                <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
+                <div className="grid grid-cols-1 gap-4 sm:grid-cols-3!">
                   <button type="button" onClick={() => setTab("projects")} className={`${CARD} p-5 text-left transition-shadow hover:shadow-md`}>
                     <p className={`text-xs font-semibold uppercase tracking-wider ${TEXT_MUTED}`}>Active Projects</p>
                     <p className={`mt-2 text-3xl font-bold ${TEXT_PRIMARY}`}>{activeProjects}</p>
@@ -221,7 +221,7 @@ export function AccountPortal({ user, profile, isAdmin }: { user: User; profile:
       </div>
 
       {/* Phone sticky bottom navigation bar (< md) */}
-      <nav aria-label="Mobile client account navigation" className="fixed inset-x-0 bottom-0 z-40 grid grid-cols-5 border-t border-[hsl(var(--border))] bg-[hsl(var(--background)/0.97)] px-1 py-1.5 backdrop-blur-md md:hidden">
+      <nav aria-label="Mobile client account navigation" className="fixed inset-x-0 bottom-0 z-40 grid grid-cols-5! md:hidden! border-t border-[hsl(var(--border))] bg-[hsl(var(--background)/0.97)] px-1 py-1.5 backdrop-blur-md">
         {NAV_ITEMS.map(item => {
           const active = tab === item.id;
           return (

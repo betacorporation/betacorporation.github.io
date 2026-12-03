@@ -88,7 +88,7 @@ export function ProfilePanel({
         <p className={`text-sm ${TEXT_SOFT}`}>Keep your contact details and password up to date.</p>
       </div>
 
-      <div className="grid grid-cols-1 gap-6 xl:grid-cols-2">
+      <div className="grid grid-cols-1 gap-6 xl:grid-cols-2!">
         <form onSubmit={handleSaveProfile} className={`${CARD} space-y-4 p-5 sm:p-6`} noValidate>
           <div className="flex items-center gap-2.5">
             <UserRound className={`h-5 w-5 ${TEXT_PRIMARY}`} aria-hidden="true" />
