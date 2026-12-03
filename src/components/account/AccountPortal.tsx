@@ -109,11 +109,11 @@ export function AccountPortal({ user, profile, isAdmin }: { user: User; profile:
                 type="button"
                 onClick={() => setTab(item.id)}
                 aria-current={active ? "page" : undefined}
-                className={`flex h-10 items-center justify-center gap-2 rounded-lg px-3 text-sm font-semibold transition-colors ${active ? "bg-[hsl(var(--primary))] !text-[hsl(var(--primary-foreground))]" : `${TEXT_SOFT} hover:bg-[hsl(var(--secondary))]`}`}
+                className={`flex h-10 items-center justify-center gap-2 rounded-lg !px-3 text-sm font-semibold transition-colors ${active ? "!bg-[hsl(var(--primary))] !text-[hsl(var(--primary-foreground))]" : `${TEXT_SOFT} hover:!bg-[hsl(var(--secondary))]`}`}
               >
                 <item.icon className="h-4 w-4 shrink-0" aria-hidden="true" />
                 <span className="truncate">{item.label}</span>
-                {count !== null && <span className={`rounded-full px-1.5 py-0.5 text-[11px] ${active ? "bg-white/20" : "bg-[hsl(var(--secondary))]"}`}>{count}</span>}
+                {count !== null && <span className={`rounded-full px-1.5 py-0.5 text-[11px] ${active ? "!bg-white/20 !text-white" : "!bg-[hsl(var(--secondary))]"}`}>{count}</span>}
               </button>
             );
           })}
@@ -132,13 +132,13 @@ export function AccountPortal({ user, profile, isAdmin }: { user: User; profile:
                     type="button"
                     onClick={() => setTab(item.id)}
                     aria-current={active ? "page" : undefined}
-                    className={`flex h-11 w-full items-center justify-between gap-3 rounded-lg px-3.5 text-sm font-semibold transition-colors ${active ? "bg-[hsl(var(--primary))] !text-[hsl(var(--primary-foreground))]" : `${TEXT_SOFT} hover:bg-[hsl(var(--secondary))]`}`}
+                    className={`flex h-11 w-full items-center justify-between gap-3 rounded-lg !px-3.5 text-sm font-semibold transition-colors ${active ? "!bg-[hsl(var(--primary))] !text-[hsl(var(--primary-foreground))]" : `${TEXT_SOFT} hover:!bg-[hsl(var(--secondary))]`}`}
                   >
                     <span className="flex min-w-0 items-center gap-3">
                       <item.icon className="h-4 w-4 shrink-0" aria-hidden="true" />
                       <span className="truncate">{item.label}</span>
                     </span>
-                    {count !== null && <span className={`rounded-full px-2 py-0.5 text-xs ${active ? "bg-white/20" : "bg-[hsl(var(--secondary))]"}`}>{count}</span>}
+                    {count !== null && <span className={`rounded-full px-2 py-0.5 text-xs ${active ? "!bg-white/20 !text-white" : "!bg-[hsl(var(--secondary))]"}`}>{count}</span>}
                   </button>
                 );
               })}
@@ -230,7 +230,7 @@ export function AccountPortal({ user, profile, isAdmin }: { user: User; profile:
               type="button"
               onClick={() => setTab(item.id)}
               aria-current={active ? "page" : undefined}
-              className={`flex flex-col items-center justify-center gap-0.5 rounded-lg py-1.5 text-[11px] font-semibold transition-colors ${active ? `!text-[hsl(var(--primary))] bg-[hsl(var(--primary)/0.08)]` : TEXT_MUTED}`}
+              className={`flex flex-col items-center justify-center gap-0.5 rounded-lg !py-1.5 text-[11px] font-semibold transition-colors ${active ? `!text-[hsl(var(--primary))] !bg-[hsl(var(--primary)/0.1)]` : TEXT_MUTED}`}
             >
               <item.icon className="h-5 w-5" aria-hidden="true" />
               <span className="truncate">{item.shortLabel}</span>

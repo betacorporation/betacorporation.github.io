@@ -12,7 +12,7 @@ export const Route = createFileRoute("/reset-password")({
 });
 
 const FIELD =
-  "mt-1.5 block h-11 w-full rounded-md border border-[hsl(var(--border))] bg-[hsl(var(--background))] px-3.5 text-sm !text-[hsl(var(--foreground))] outline-none focus:border-[hsl(var(--primary))] focus:ring-2 focus:ring-[hsl(var(--primary)/0.2)]";
+  "mt-1.5 block h-11 w-full rounded-md border border-[hsl(var(--border))] !bg-[hsl(var(--background))] !px-3.5 text-sm !text-[hsl(var(--foreground))] outline-none focus:border-[hsl(var(--primary))] focus:ring-2 focus:ring-[hsl(var(--primary)/0.2)]";
 
 function ResetPasswordPage() {
   const [ready, setReady] = useState(false);

@@ -7,7 +7,7 @@ import { changePasswordSchema, profileSchema, type ClientProfile } from "@/lib/a
 import { AUTH_QUERY_KEY } from "@/lib/use-auth-session";
 
 const FIELD =
-  "mt-1.5 block h-11 w-full rounded-md border border-[hsl(var(--border))] bg-[hsl(var(--background))] px-3.5 text-sm !text-[hsl(var(--foreground))] outline-none focus:border-[hsl(var(--primary))] focus:ring-2 focus:ring-[hsl(var(--primary)/0.2)]";
+  "mt-1.5 block h-11 w-full rounded-md border border-[hsl(var(--border))] !bg-[hsl(var(--background))] !px-3.5 text-sm !text-[hsl(var(--foreground))] outline-none focus:border-[hsl(var(--primary))] focus:ring-2 focus:ring-[hsl(var(--primary)/0.2)]";
 
 export function ProfilePanel({
   userId,

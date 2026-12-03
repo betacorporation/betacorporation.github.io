@@ -11,7 +11,7 @@ import { AUTH_QUERY_KEY } from "@/lib/use-auth-session";
 type AuthMode = "signin" | "signup" | "forgot";
 
 const INPUT =
-  "mt-1.5 block h-11 w-full rounded-md border border-[hsl(var(--border))] bg-[hsl(var(--background))] px-3.5 text-sm !text-[hsl(var(--foreground))] outline-none focus:border-[hsl(var(--primary))] focus:ring-2 focus:ring-[hsl(var(--primary)/0.2)]";
+  "mt-1.5 block h-11 w-full rounded-md border border-[hsl(var(--border))] !bg-[hsl(var(--background))] !px-3.5 text-sm !text-[hsl(var(--foreground))] outline-none focus:border-[hsl(var(--primary))] focus:ring-2 focus:ring-[hsl(var(--primary)/0.2)]";
 
 function GoogleLogo() {
   return (
@@ -159,7 +159,7 @@ export function AccountAuthCard() {
                 role="tab"
                 aria-selected={mode === "signin"}
                 onClick={() => switchMode("signin")}
-                className={`h-9 rounded-md text-sm font-semibold transition-colors ${mode === "signin" ? "bg-[hsl(var(--background))] shadow-sm !text-[hsl(var(--primary))]" : TEXT_SOFT}`}
+                className={`h-9 rounded-md text-sm font-semibold transition-colors ${mode === "signin" ? "!bg-[hsl(var(--background))] shadow-sm !text-[hsl(var(--primary))]" : TEXT_SOFT}`}
               >
                 Sign In
               </button>
@@ -168,7 +168,7 @@ export function AccountAuthCard() {
                 role="tab"
                 aria-selected={mode === "signup"}
                 onClick={() => switchMode("signup")}
-                className={`h-9 rounded-md text-sm font-semibold transition-colors ${mode === "signup" ? "bg-[hsl(var(--background))] shadow-sm !text-[hsl(var(--primary))]" : TEXT_SOFT}`}
+                className={`h-9 rounded-md text-sm font-semibold transition-colors ${mode === "signup" ? "!bg-[hsl(var(--background))] shadow-sm !text-[hsl(var(--primary))]" : TEXT_SOFT}`}
               >
                 Create Account
               </button>

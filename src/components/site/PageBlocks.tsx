@@ -15,9 +15,9 @@ export const IMPORTED_DOCUMENT = {
 
 export const CONTAINER = "container mx-auto px-4 w-full max-w-7xl";
 const BTN = "inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium transition-colors h-11 px-6";
-export const BTN_PRIMARY = `${BTN} bg-[hsl(var(--primary))] !text-[hsl(var(--primary-foreground))] hover:bg-[hsl(var(--primary)/0.9)]`;
-export const BTN_OUTLINE = `${BTN} border border-[hsl(var(--primary)/0.3)] bg-[hsl(var(--background))] !text-[hsl(var(--primary))] hover:bg-[hsl(var(--primary)/0.05)]`;
-export const BTN_WHATSAPP = `${BTN} bg-[#25D366] !text-[hsl(0_0%_100%)] hover:bg-[#1ebe5a]`;
+export const BTN_PRIMARY = `${BTN} !bg-[hsl(var(--primary))] !text-[hsl(var(--primary-foreground))] hover:!bg-[hsl(var(--primary)/0.9)]`;
+export const BTN_OUTLINE = `${BTN} border border-[hsl(var(--primary)/0.3)] !bg-[hsl(var(--background))] !text-[hsl(var(--primary))] hover:!bg-[hsl(var(--primary)/0.05)]`;
+export const BTN_WHATSAPP = `${BTN} !bg-[#25D366] !text-[hsl(0_0%_100%)] hover:!bg-[#1ebe5a]`;
 export const TEXT_PRIMARY = "!text-[hsl(var(--primary))]";
 export const TEXT_SOFT = "!text-[hsl(var(--foreground)/0.75)]";
 export const TEXT_MUTED = "!text-[hsl(var(--muted-foreground))]";

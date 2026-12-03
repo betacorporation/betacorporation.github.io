@@ -6,7 +6,7 @@ import { supabase } from "@/integrations/supabase/client";
 import { PROJECT_SERVICES, formatDate, projectRequestSchema, projectStatusMeta, type ClientProject } from "@/lib/account";
 
 const FIELD =
-  "mt-1.5 block w-full rounded-md border border-[hsl(var(--border))] bg-[hsl(var(--background))] px-3.5 py-2.5 text-sm !text-[hsl(var(--foreground))] outline-none focus:border-[hsl(var(--primary))] focus:ring-2 focus:ring-[hsl(var(--primary)/0.2)]";
+  "mt-1.5 block w-full rounded-md border border-[hsl(var(--border))] !bg-[hsl(var(--background))] !px-3.5 !py-2.5 text-sm !text-[hsl(var(--foreground))] outline-none focus:border-[hsl(var(--primary))] focus:ring-2 focus:ring-[hsl(var(--primary)/0.2)]";
 
 export function ProjectsPanel({ userId, projects }: { userId: string; projects: ClientProject[] }) {
   const queryClient = useQueryClient();
@@ -44,9 +44,9 @@ export function ProjectsPanel({ userId, projects }: { userId: string; projects: 
 
   return (
     <div className="space-y-5">
-      <div className="grid grid-cols-[minmax(0,1fr)_auto] items-center gap-3 sm:flex sm:flex-wrap sm:justify-between">
+      <div className="flex flex-wrap items-center justify-between gap-3">
         <div className="min-w-0">
-          <h2 className={`truncate text-xl font-bold sm:text-2xl ${TEXT_PRIMARY}`}>Projects</h2>
+          <h2 className={`text-xl font-bold sm:text-2xl ${TEXT_PRIMARY}`}>Projects</h2>
           <p className={`text-sm ${TEXT_SOFT}`}>Follow milestones, preview links, or start a new brief.</p>
         </div>
         <button type="button" onClick={() => { setOpen(v => !v); setError(null); }} className={`${open ? BTN_OUTLINE : BTN_PRIMARY} h-10 shrink-0 px-4`}>
