@@ -1,6 +1,5 @@
 import { useState, type FormEvent } from "react";
 import { useQueryClient } from "@tanstack/react-query";
-import { LovableMark } from "@lovable.dev/cloud-auth-js/react";
 import { CheckCircle2, FileText, LifeBuoy, MailCheck, Receipt, ShieldCheck } from "lucide-react";
 import { BTN_OUTLINE, BTN_PRIMARY, CARD, TEXT_MUTED, TEXT_PRIMARY, TEXT_SOFT } from "@/components/site/PageBlocks";
 import { lovable } from "@/integrations/lovable/index";
@@ -42,12 +41,12 @@ export function AccountAuthCard() {
     setNotice(null);
   };
 
-  async function handleOAuth(provider: "google" | "lovable") {
+  async function handleGoogleSignIn() {
     setError(null);
     setNotice(null);
     setBusy(true);
     try {
-      const result = await lovable.auth.signInWithOAuth(provider, {
+      const result = await lovable.auth.signInWithOAuth("google", {
         redirect_uri: `${window.location.origin}/account`,
       });
       if (result.error) {
@@ -191,21 +190,12 @@ export function AccountAuthCard() {
               <button
                 type="button"
                 disabled={busy}
-                onClick={() => handleOAuth("google")}
+                onClick={handleGoogleSignIn}
                 style={{ backgroundColor: "#FFFFFF", border: "1px solid #747775", color: "#1F1F1F" }}
                 className="inline-flex h-11 w-full items-center justify-center gap-[10px] rounded-md px-3 text-[14px] leading-[20px] font-medium transition-opacity hover:opacity-90 disabled:opacity-60"
               >
                 <GoogleLogo />
                 Continue with Google
-              </button>
-              <button
-                type="button"
-                disabled={busy}
-                onClick={() => handleOAuth("lovable")}
-                className={`${BTN_OUTLINE} w-full px-3 gap-[10px] text-[14px] leading-[20px] font-medium disabled:opacity-60`}
-              >
-                <LovableMark className="h-[18px] w-[18px] shrink-0" />
-                Continue with Lovable
               </button>
               <div className="relative py-2 text-center">
                 <span className={`relative z-10 bg-[hsl(var(--card))] px-3 text-xs uppercase tracking-wider ${TEXT_MUTED}`}>or with email</span>

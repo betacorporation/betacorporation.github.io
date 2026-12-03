@@ -128,7 +128,7 @@ export function ProfilePanel({
             <KeyRound className={`h-5 w-5 ${TEXT_PRIMARY}`} aria-hidden="true" />
             <h3 className="text-base font-semibold">Change Password</h3>
           </div>
-          <p className={`text-xs ${TEXT_MUTED}`}>For email/password accounts. If you signed in with Google or Lovable, manage your password there.</p>
+          <p className={`text-xs ${TEXT_MUTED}`}>For email/password accounts. If you signed in with Google, manage your password there.</p>
           {pwErr && <div role="alert" className="rounded-md border border-red-300 bg-red-50 px-3 py-2 text-sm !text-red-700">{pwErr}</div>}
           {pwOk && (
             <div role="status" className="flex items-center gap-2 rounded-md border border-emerald-300 bg-emerald-50 px-3 py-2 text-sm !text-emerald-800">
