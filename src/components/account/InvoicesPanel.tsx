@@ -123,7 +123,7 @@ export function InvoicesPanel({ userId, invoices }: { userId: string; invoices: 
                           value={refInput}
                           onChange={e => setRefInput(e.target.value)}
                           placeholder="Enter M-Pesa code e.g. TK48AB12CD"
-                          className="h-10 flex-1 rounded-md border border-[hsl(var(--border))] bg-[hsl(var(--background))] px-3 text-sm uppercase !text-[hsl(var(--foreground))] outline-none focus:border-[hsl(var(--primary))]"
+                          className="h-10 flex-1 rounded-md border border-[hsl(var(--border))] !bg-[hsl(var(--background))] !px-3 text-sm uppercase !text-[hsl(var(--foreground))] outline-none focus:border-[hsl(var(--primary))]"
                         />
                         <div className="flex gap-2">
                           <button type="submit" disabled={busyId === invoice.id} className={`${BTN_PRIMARY} h-10 flex-1 px-4 sm:flex-none disabled:opacity-60`}>
